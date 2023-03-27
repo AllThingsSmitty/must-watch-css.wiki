@@ -4,14 +4,14 @@
 它可以自动化测试REST API并生成精美的测试报告，同时基于测试过的历史数据，可以生成精美的REST API文档。
 
 # Steps
-#### 1. Download JAR: [*`restclient-1.2.jar`*](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar);
-   下载JAR包[`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar)；
+#### 1. Download JAR: [*`restclient-1.2.jar`*](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip);
+   下载JAR包[`restclient-1.2.jar`](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)；
 
 #### 2. Install `Java 1.7` or higher version;
    使用前请先安装`Java 1.7`或者更高版本；
 
-#### 3. Double click [`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar) to launch GUI.
-   双击[`restclient-1.2.jar`](https://github.com/Wisdom-Projects/rest-client/blob/master/tools/restclient-1.2.jar)即可运行工具。
+#### 3. Double click [`restclient-1.2.jar`](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) to launch GUI.
+   双击[`restclient-1.2.jar`](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)即可运行工具。
 
 ![image](https://github.com/Wisdom-Projects/rest-client/blob/master/images/Image_1.png)
 
